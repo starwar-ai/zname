@@ -22,6 +22,8 @@ export type GeneratedDeclaration = {
   confidence: number;
   reviewRequired: boolean;
   reviewReason: string;
+  provider?: string;
+  model?: string;
 };
 
 export type HistoricalVariants = {

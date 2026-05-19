@@ -60,7 +60,7 @@ CREATE TABLE IF NOT EXISTS declaration_name_generation_job_item (
 
 CREATE TABLE IF NOT EXISTS declaration_name_audit_log (
   id BIGINT PRIMARY KEY AUTO_INCREMENT,
-  mapping_id BIGINT NOT NULL,
+  mapping_id BIGINT NULL,
   action VARCHAR(50) NOT NULL,
   actor VARCHAR(100) NULL,
   before_json JSON NULL,
